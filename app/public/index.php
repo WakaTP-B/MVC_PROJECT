@@ -1,5 +1,3 @@
-<h1>My first MVC</h1>
-
 <?php
 require_once(__DIR__ . "/../core/App.php");
 
